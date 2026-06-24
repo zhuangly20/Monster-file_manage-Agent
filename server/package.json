@@ -1,0 +1,20 @@
+{
+  "name": "file-organizer-server",
+  "version": "1.0.0",
+  "description": "文件整理助手后端服务",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "mammoth": "^1.12.0",
+    "openai": "^4.52.0",
+    "pdf-parse": "^2.4.5",
+    "xlsx": "^0.18.5"
+  }
+}

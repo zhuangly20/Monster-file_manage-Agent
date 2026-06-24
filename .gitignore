@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Logs
+*.log
+*.err.log
+*.out.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+
+# Temp files
+~$*
+
+# Environment
+.env
+.env.local
+
+# Claude Code local config
+.claude/
